@@ -1,4 +1,4 @@
-# BetterYahoo
+# BetterYahoo [MAY NO LONGER WORK - DEPRECATED]
 Go back to the old Yahoo UI or customize your Basic UI experience.
 
 Looking for a similar Yahoo experience as before? Go back to the old UI or enhance the Basic UI experience with BetterYahoo! Press on the extension icon for the settings page.
